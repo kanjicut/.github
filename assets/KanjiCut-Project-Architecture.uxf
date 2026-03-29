@@ -1,0 +1,91 @@
+<diagram program="umletino" version="15.1"><zoom_level>9</zoom_level><help_text>Space for diagram notes</help_text><element><id>UMLClass</id><coordinates><x>243</x><y>243</y><w>207</w><h>135</h></coordinates><panel_attributes>Contributing Docs
+contributing.kanjicut.com
+bg=gray
+--
+Mdbook
+--
+Includes:
+- Design guide
+- Code style guide
+- Method documentation
+- Pull request guide
+- Commit guide
+
+
+</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>243</x><y>153</y><w>207</w><h>81</h></coordinates><panel_attributes>Data Docs
+data.kanjicut.com
+bg=gray
+--
+Mdbook
+--
+How to access and use the data.</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>99</x><y>450</y><w>207</w><h>99</h></coordinates><panel_attributes>Website
+www.kanjicut.com
+bg=red
+--
+Next.js
+Storybook
+--
+Website plan WIP.</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>837</x><y>450</y><w>441</w><h>234</h></coordinates><panel_attributes>Anki Addon
+bg=blue
+--
+Next.js
+Storybook
+--
+General Settings
+- Deck list: Add and remove decks from the watch list
+- Scan Deck Button: Trigger new note for all found non-existing scanned kanji inside deck.
+- Clear deck button: Clears all added kanji cards from the specified deck.
+--
+Note &amp; Cards
+- Note field list with dropdown list of KanjiCut data fields (default None). 
+Allow fields to have fallbacks if empty in priority order.
+- List of card templates with a toggle for whether that card will be added for 
+each kanji. Multiple cards can be added at a time.
+--
+Custom Keywords
+- Source list: File paths to check for custom keywords (show ! if the imported file is not
+a JSON file or does not have the required key-value pairs)
+
+
+</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>477</x><y>153</y><w>207</w><h>198</h></coordinates><panel_attributes>Data
+kanjicut-data
+bg=orange
+--
+kanji
+hexadecimal
+components
+kanjivg_svg
+keywords:
+	- jpdb_keyword: str (?)
+	- rtk_keyword: str
+	- kklc_keyword: str (?)
+	- wanikanji_keyword: str (?)
+	- WIP
+&amp; kanjidic fields</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>441</x><y>153</y><w>54</w><h>27</h></coordinates><panel_attributes>lt=&lt;&lt;-</panel_attributes><additional_attributes>40;10;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>477</x><y>450</y><w>207</w><h>153</h></coordinates><panel_attributes>API
+bg=white
+--
+The follow functions must 
+be implemented in each project:
+--
+is_kanji(kanji): Bool
+&gt; Filters for specific character sets
+
+fetch_kanji(kanji): Object?
+
+list_keyword(keyword): List[Kanji]
+
+</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>675</x><y>450</y><w>180</w><h>36</h></coordinates><panel_attributes>lt=&lt;&lt;-
+&lt; Implements in Python</panel_attributes><additional_attributes>10;20;180;20</additional_attributes></element><element><id>Relation</id><coordinates><x>297</x><y>450</y><w>198</w><h>36</h></coordinates><panel_attributes>lt=&lt;&lt;-
+Implements in TypeScript &gt;</panel_attributes><additional_attributes>200;20;10;20</additional_attributes></element><element><id>Relation</id><coordinates><x>567</x><y>342</y><w>216</w><h>126</h></coordinates><panel_attributes>lt=&lt;&lt;-
+Requires data to be bundled on build
+(but left out of commit)</panel_attributes><additional_attributes>10;10;10;120</additional_attributes></element><element><id>UMLNote</id><coordinates><x>711</x><y>153</y><w>234</w><h>63</h></coordinates><panel_attributes>Note..
+bg=green
+Keyword sources marked with (?)
+means that permission munst be sought
+before adding their keywords as a source.</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLNote</id><coordinates><x>477</x><y>621</y><w>207</w><h>90</h></coordinates><panel_attributes>Note..
+bg=green
+is_* → boolean check
+get_* → simple attribute access
+fetch_* → external source (DB/API)
+find_* → lookup with conditions
+list_* → multiple returns</panel_attributes><additional_attributes></additional_attributes></element></diagram>
