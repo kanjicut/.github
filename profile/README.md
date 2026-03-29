@@ -33,7 +33,7 @@ We offer:
 - An Anki add-on that automatically scans your deck for new kanji and breaks them down into their components. The add-on then inserts those components right before the scanned card, for an I+1 learning experience.
 
 
-## The KanjiCut Philosophy
+## Our Philosophy
 KanjiCut is inspired by the same ideas as RTK and similar learning methods. Each kanji is simplified into a single keyword, making it easier to remember using mnemonics and short stories.
 
 Unlike RTK, the kanji you learn in KanjiCut depends on the cards you add to your deck. It’s designed to work alongside sentence mining, so kanji cards appear right before you encounter that kanji in a sentence card.
@@ -41,6 +41,9 @@ Unlike RTK, the kanji you learn in KanjiCut depends on the cards you add to your
 KanjiCut also introduces the smallest components of a kanji first, before you learn the full character. This follows an I+1 learning approach, helping you learn new kanji step by step without feeling overwhelmed.
 
 There are other great tools with similar approaches, like [jpdb](https://jpdb.io/). However, KanjiCut's goal is to provide an Anki-focused experience that is fully customisable and fits into your existing workflow.
+
+# Contributors
+Contributors are very welcome. Contributor guidelines and documentation will be available soon.
 
 # Architecture
 The planned architecture as of March 2026.
