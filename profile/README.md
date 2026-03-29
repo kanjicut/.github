@@ -1,6 +1,6 @@
 <div align="center">
     <picture>
-        <img src="./assets/kanjicut-brandmark.svg" 
+        <img src="../assets/kanjicut-brandmark.svg" 
         height=100
         alt="KanjiCut"
         >
@@ -45,5 +45,5 @@ There are other great tools with similar approaches, like [jpdb](https://jpdb.io
 # Architecture
 The planned architecture as of March 2026.
 
-<img src="./assets/KanjiCut-Project-Architecture.png" />
+<img src="../assets/KanjiCut-Project-Architecture.png" />
 
